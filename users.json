@@ -1,0 +1,25 @@
+[
+    {
+        "name":"Alice",
+        "email":"jlice@example.com",
+        "password":"123"
+    },
+
+    {
+        "name":"Joseph",
+        "email":"joseph@example.com",
+        "password":"123"
+    },
+
+    {
+        "name":"Raj",
+        "email":"raj@example.com",
+        "password":"123"
+    },
+
+    {
+        "name":"Gamana",
+        "email":"gamana@example.com",
+        "password":"5678"
+    }
+]
